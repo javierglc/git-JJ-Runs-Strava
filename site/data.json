@@ -10142,6 +10142,20 @@
       "subtype": "Yoga",
       "type": "Yoga",
       "year": 2026
+    },
+    {
+      "date": "2026-12-02",
+      "hour": 6,
+      "subtype": "Ride",
+      "type": "Ride",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-02",
+      "hour": 6,
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -20016,6 +20030,15 @@
           "distance": 21540.5,
           "elevation_gain": 51.0,
           "moving_time": 5739.0
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            "21197861410"
+          ],
+          "count": 1,
+          "distance": 1769.0,
+          "elevation_gain": 2.0,
+          "moving_time": 473.0
         }
       },
       "RockClimbing": {
@@ -22154,6 +22177,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 3339.0
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            "21198265770"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 4205.0
         }
       },
       "Yoga": {
@@ -22727,7 +22759,7 @@
       }
     }
   },
-  "generated_at": "2026-12-01T05:35:27.243324+00:00",
+  "generated_at": "2026-12-02T12:57:51.541538+00:00",
   "other_bucket": "OtherSports",
   "repo": "javierglc/git-JJ-Runs-Strava",
   "source": "strava",

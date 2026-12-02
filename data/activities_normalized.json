@@ -18835,5 +18835,31 @@
     "start_date_local": "2026-11-28T09:01:17Z",
     "type": "Yoga",
     "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 1769.0,
+    "elevation_gain": 2.0,
+    "id": "21197861410",
+    "moving_time": 473.0,
+    "name": "Morning Ride",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-02T06:20:31Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21198265770",
+    "moving_time": 4205.0,
+    "name": "Morning Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-02T06:40:15Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]

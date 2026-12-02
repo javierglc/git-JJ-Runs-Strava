@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T05:35:27.228686+00:00",
+  "generated_at": "2026-12-02T12:57:51.524553+00:00",
   "years": {
     "2021": {
       "Ride": {
@@ -9872,6 +9872,15 @@
           "distance": 21540.5,
           "elevation_gain": 51.0,
           "moving_time": 5739.0
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            "21197861410"
+          ],
+          "count": 1,
+          "distance": 1769.0,
+          "elevation_gain": 2.0,
+          "moving_time": 473.0
         }
       },
       "RockClimbing": {
@@ -12010,6 +12019,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 3339.0
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            "21198265770"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 4205.0
         }
       },
       "Yoga": {
