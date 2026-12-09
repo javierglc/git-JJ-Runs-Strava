@@ -18900,5 +18900,31 @@
     "start_date_local": "2026-12-07T06:11:14Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-07",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21268690384",
+    "moving_time": 658.0,
+    "name": "Evening Yoga",
+    "raw_activity_type": "Yoga",
+    "raw_type": "Yoga",
+    "start_date_local": "2026-12-07T19:13:11Z",
+    "type": "Yoga",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21269045091",
+    "moving_time": 3696.0,
+    "name": "Morning Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-08T05:59:04Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]

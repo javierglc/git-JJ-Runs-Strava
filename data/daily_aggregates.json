@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T04:03:31.138666+00:00",
+  "generated_at": "2026-12-09T01:11:55.651683+00:00",
   "years": {
     "2021": {
       "Ride": {
@@ -12055,6 +12055,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 3949.0
+        },
+        "2026-12-08": {
+          "activity_ids": [
+            "21269045091"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3696.0
         }
       },
       "Yoga": {
@@ -12624,6 +12633,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1461.0
+        },
+        "2026-12-07": {
+          "activity_ids": [
+            "21268690384"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 658.0
         }
       }
     }
