@@ -10212,6 +10212,13 @@
       "subtype": "Yoga",
       "type": "Yoga",
       "year": 2026
+    },
+    {
+      "date": "2026-12-12",
+      "hour": 7,
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -22287,6 +22294,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 3696.0
+        },
+        "2026-12-12": {
+          "activity_ids": [
+            "21316102837"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3468.0
         }
       },
       "Yoga": {
@@ -22887,7 +22903,7 @@
       }
     }
   },
-  "generated_at": "2026-12-12T07:26:34.807165+00:00",
+  "generated_at": "2026-12-13T05:51:37.420086+00:00",
   "other_bucket": "OtherSports",
   "repo": "javierglc/git-JJ-Runs-Strava",
   "source": "strava",
