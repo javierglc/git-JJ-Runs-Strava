@@ -19069,5 +19069,18 @@
     "start_date_local": "2026-12-23T06:35:24Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21493313608",
+    "moving_time": 1331.0,
+    "name": "Morning Yoga",
+    "raw_activity_type": "Yoga",
+    "raw_type": "Yoga",
+    "start_date_local": "2026-12-28T08:46:40Z",
+    "type": "Yoga",
+    "year": 2026
   }
 ]
