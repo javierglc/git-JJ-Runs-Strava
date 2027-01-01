@@ -19108,5 +19108,18 @@
     "start_date_local": "2026-12-29T19:08:53Z",
     "type": "Yoga",
     "year": 2026
+  },
+  {
+    "date": "2027-01-01",
+    "distance": 6556.0,
+    "elevation_gain": 150.0,
+    "id": "21546260952",
+    "moving_time": 7913.0,
+    "name": "Afternoon Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2027-01-01T14:09:37Z",
+    "type": "Walk",
+    "year": 2027
   }
 ]

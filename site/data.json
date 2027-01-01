@@ -10289,6 +10289,13 @@
       "subtype": "Yoga",
       "type": "Yoga",
       "year": 2026
+    },
+    {
+      "date": "2027-01-01",
+      "hour": 14,
+      "subtype": "Walk",
+      "type": "Walk",
+      "year": 2027
     }
   ],
   "aggregates": {
@@ -23061,9 +23068,22 @@
           "moving_time": 1250.0
         }
       }
+    },
+    "2027": {
+      "Walk": {
+        "2027-01-01": {
+          "activity_ids": [
+            "21546260952"
+          ],
+          "count": 1,
+          "distance": 6556.0,
+          "elevation_gain": 150.0,
+          "moving_time": 7913.0
+        }
+      }
     }
   },
-  "generated_at": "2026-12-31T21:14:50.707207+00:00",
+  "generated_at": "2027-01-01T21:37:37.228001+00:00",
   "other_bucket": "OtherSports",
   "repo": "javierglc/git-JJ-Runs-Strava",
   "source": "strava",
@@ -23157,6 +23177,7 @@
     2023,
     2024,
     2025,
-    2026
+    2026,
+    2027
   ]
 }
